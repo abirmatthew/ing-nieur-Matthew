@@ -1,0 +1,38 @@
+# Environnements virtuels
+venv/
+env/
+__pycache__/
+
+# Fichiers de données volumineux
+data/processed/
+*.npy
+*.npz
+*.h5
+*.hdf5
+
+# Modèles entraînés
+models/*.h5
+models/*.hdf5
+models/*.pb
+
+# Fichiers temporaires
+*.tmp
+*~
+.DS_Store
+Thumbs.db
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Fichiers de configuration locaux
+.env
+*.env
+
+# Fichiers de cache
+.cache/
